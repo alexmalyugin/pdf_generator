@@ -1,0 +1,26 @@
+﻿[
+  {
+    "invoice_id": "2001",
+    "issue_date": "2025-02-01",
+    "due_date": "2025-02-28",
+    "customer_name": "Мария Лебедева",
+    "customer_email": "maria@example.com",
+    "item_description": "Разработка лендинга",
+    "quantity": 1,
+    "unit_price": 8200,
+    "currency": "RUB",
+    "notes": "Согласовано с отделом маркетинга"
+  },
+  {
+    "invoice_id": "2002",
+    "issue_date": "2025-02-05",
+    "due_date": "2025-03-05",
+    "customer_name": "Bright Future LLC",
+    "customer_email": "team@brightfuture.us",
+    "item_description": "Support retainer (March)",
+    "quantity": 10,
+    "unit_price": 150,
+    "currency": "USD",
+    "notes": "Priority SLA"
+  }
+]

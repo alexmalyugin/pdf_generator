@@ -1,0 +1,4 @@
+﻿invoice_id,date,due_date,customer_name,customer_email,item_description,quantity,total,currency,notes
+1001,1/15/2025,2/14/2025,Ирина Коваль,irina@example.com,Консультационные услуги,5,1200,RUB,Оплата в течение 30 дней
+1002,1/20/2025,2/19/2025,Arthur Lee,arthur@example.com,UX аудит,2,1800,USD,Благодарим за сотрудничество!
+1003,1/26/2025,2/25/2025,"ООО ""Вектор""",info@vector.ru,Интеграция API,1,4500,RUB,Включает техническую поддержку
